@@ -1,6 +1,6 @@
 {
   "name": "@angular/localize",
-  "version": "22.4.0-next.1+sha-fe2418a",
+  "version": "22.4.0-next.1+sha-003078b",
   "description": "Angular - library for localizing messages",
   "bin": {
     "localize-translate": "./tools/bundles/src/translate/cli.js",
@@ -66,8 +66,8 @@
     "yargs": "^18.0.0"
   },
   "peerDependencies": {
-    "@angular/compiler": "22.4.0-next.1+sha-fe2418a",
-    "@angular/compiler-cli": "22.4.0-next.1+sha-fe2418a"
+    "@angular/compiler": "22.4.0-next.1+sha-003078b",
+    "@angular/compiler-cli": "22.4.0-next.1+sha-003078b"
   },
   "module": "./fesm2022/localize.mjs",
   "typings": "./types/localize.d.ts",
