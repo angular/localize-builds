@@ -11,7 +11,7 @@ import {
   Xliff2TranslationSerializer,
   XmbTranslationSerializer,
   checkDuplicateMessages
-} from "./chunk-2LKQ2THX.js";
+} from "./chunk-2TIUJCMO.js";
 import {
   ArbTranslationParser,
   SimpleJsonTranslationParser,
@@ -21,7 +21,7 @@ import {
   makeEs2015TranslatePlugin,
   makeEs5TranslatePlugin,
   makeLocalePlugin
-} from "./chunk-R4K6MOLG.js";
+} from "./chunk-XP432IGF.js";
 import {
   Diagnostics,
   buildLocalizeReplacement,

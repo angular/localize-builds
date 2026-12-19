@@ -13,7 +13,7 @@ import {
   XmbTranslationSerializer,
   checkDuplicateMessages,
   parseFormatOptions
-} from "../../chunk-2LKQ2THX.js";
+} from "../../chunk-2TIUJCMO.js";
 import "../../chunk-IV3OFVAV.js";
 
 // packages/localize/tools/src/extract/cli.ts

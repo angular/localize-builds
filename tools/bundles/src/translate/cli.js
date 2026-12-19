@@ -12,7 +12,7 @@ import {
   makeEs2015TranslatePlugin,
   makeEs5TranslatePlugin,
   makeLocalePlugin
-} from "../../chunk-R4K6MOLG.js";
+} from "../../chunk-XP432IGF.js";
 import {
   Diagnostics
 } from "../../chunk-IV3OFVAV.js";
