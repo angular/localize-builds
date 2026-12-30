@@ -141,7 +141,7 @@ function moveToDependencies(host) {
     return;
   }
   (0, import_dependencies.removePackageJsonDependency)(host, "@angular/localize");
-  return (0, import_utility.addDependency)("@angular/localize", `~22.4.0-next.2+sha-addb86f`);
+  return (0, import_utility.addDependency)("@angular/localize", `~22.4.0-next.2+sha-219dac6`);
 }
 function ng_add_default(options) {
   const projectName = options.project;
